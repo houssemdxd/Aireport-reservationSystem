@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AM.Core.Domain
+{
+    //[Table("Travellers")]
+    public class Traveller : Passenger
+    {
+        public string HealthInfromation { get; set; }
+        public string Nationality { get; set; }
+        public override string ToString()
+        {
+            return 
+                base.ToString() + 
+                "HealthInfromation: " + HealthInfromation + 
+                "Nationality: " + Nationality;
+        }
+        public override string GetPassengerType()
+        {
+            return "I'm a traveller ";
+        }
+    }
+}

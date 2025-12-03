@@ -1,0 +1,11 @@
+E:\.Net\AMwithclass\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.deps.json
+E:\.Net\AMwithclass\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.dll
+E:\.Net\AMwithclass\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.pdb
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.AssemblyInfoInputs.cache
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.AssemblyInfo.cs
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.csproj.CoreCompileInputs.cache
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.dll
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\refint\AM.Core.Domain.dll
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.pdb
+E:\.Net\AMwithclass\AM.Core.Domain\obj\Debug\net8.0\ref\AM.Core.Domain.dll

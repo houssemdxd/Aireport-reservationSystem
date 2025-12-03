@@ -1,0 +1,17 @@
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Services.deps.json
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Services.dll
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Services.pdb
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Domain.dll
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Interfaces.dll
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Domain.pdb
+E:\.Net\AMwithclass\AM.Core.Services\bin\Debug\net8.0\AM.Core.Interfaces.pdb
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.csproj.AssemblyReference.cache
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.AssemblyInfoInputs.cache
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.AssemblyInfo.cs
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.csproj.CoreCompileInputs.cache
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core..3E0FF464.Up2Date
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.dll
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\refint\AM.Core.Services.dll
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\AM.Core.Services.pdb
+E:\.Net\AMwithclass\AM.Core.Services\obj\Debug\net8.0\ref\AM.Core.Services.dll
